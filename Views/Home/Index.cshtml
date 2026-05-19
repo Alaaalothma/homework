@@ -1,4 +1,5 @@
-﻿@model List<TodoApp.Models.TaskItem>
+﻿@model IEnumerable<TodoApp.Models.TaskItem>
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -9,27 +10,39 @@
     <h1>قائمة المهام اليومية</h1>
    
     <ul>
-        @foreach (var task in Model)
+        @if (Model != null)
         {
-            <li>
-                @if(task.IsComplete)
-                {
-                    <s>@task.Title</s>
-                }
-                else
-                {
-                    @task.Title
-                    <form method="post" asp-action="CompleteTodo" style="display:inline;">
-                        <input type="hidden" name="id" value="@task.Id" />
-                        <button type="submit">اكتمل</button>
-                    </form>
-                }
-            </li>
+            @foreach (var task in Model)
+            {
+                <li>
+                    @if(task.IsComplete)
+                    {
+                        <s>@task.Title</s>
+                    }
+                    else
+                    {
+                        <!-- نموذج التعديل المصحح بالكامل -->
+                        <form method="post" asp-controller="Home" asp-action="EditTask" style="display:inline;">
+                            <input type="hidden" name="id" value="@task.Id" />
+                            <input type="text" name="title" value="@task.Title" required />
+                            <button type="submit">تعديل</button>
+                        </form>
+
+                        <!-- زر اكتمال المهمة -->
+                        <form method="post" asp-controller="Home" asp-action="CompleteTodo" style="display:inline; margin-left: 5px;">
+                            <input type="hidden" name="id" value="@task.Id" />
+                            <button type="submit">اكتمل</button>
+                        </form>
+                    }
+                </li>
+            }
         }
     </ul>
 
-    <form method="post" asp-action="AddTask">
-        <input type="text" name="title" placeholder="جديدة مهمة أضف" />
+    <hr />
+    <h3>إضافة مهمة جديدة</h3>
+    <form method="post" asp-controller="Home" asp-action="AddTask">
+        <input type="text" name="title" placeholder="أضف مهمة جديدة" required />
         <button type="submit">إضافة</button>
     </form>
 </body>
