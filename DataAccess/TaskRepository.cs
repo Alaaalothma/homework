@@ -29,10 +29,13 @@ namespace NTierTodoApp.DataAccess
         }
 
         // حذف مهمة (وظيفة مطلوبة منك لإكمالها لاحقاً)
-        public void Delete(int id)
-        {
-            // TODO: ابحث عن المهمة باستخدام الـ id
-            // TODO: إذا كانت المهمة موجودة قم بإزالتها من القائمة
-        }
+       public void Delete(int id)
+      {
+    var task = GetById(id);
+    if (task != null)
+    {
+        tasks.Remove(task);
+    }
+       }
     }
 }
