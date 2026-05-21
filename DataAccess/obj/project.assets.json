@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\planet\\TodoSolution\\DataAccess\\DataAccess.csproj",
+      "projectUniqueName": "c:\\Users\\planet\\TodoApp\\DataAccess\\DataAccess.csproj",
       "projectName": "DataAccess",
-      "projectPath": "C:\\Users\\planet\\TodoSolution\\DataAccess\\DataAccess.csproj",
+      "projectPath": "c:\\Users\\planet\\TodoApp\\DataAccess\\DataAccess.csproj",
       "packagesPath": "C:\\Users\\planet\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\planet\\TodoSolution\\DataAccess\\obj\\",
+      "outputPath": "c:\\Users\\planet\\TodoApp\\DataAccess\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\planet\\AppData\\Roaming\\NuGet\\NuGet.Config"

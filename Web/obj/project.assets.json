@@ -50,11 +50,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\planet\\TodoSolution\\Web\\Web.csproj",
+      "projectUniqueName": "c:\\Users\\planet\\TodoApp\\Web\\Web.csproj",
       "projectName": "Web",
-      "projectPath": "C:\\Users\\planet\\TodoSolution\\Web\\Web.csproj",
+      "projectPath": "c:\\Users\\planet\\TodoApp\\Web\\Web.csproj",
       "packagesPath": "C:\\Users\\planet\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\planet\\TodoSolution\\Web\\obj\\",
+      "outputPath": "c:\\Users\\planet\\TodoApp\\Web\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\planet\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -69,8 +69,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\planet\\TodoSolution\\Business\\Business.csproj": {
-              "projectPath": "C:\\Users\\planet\\TodoSolution\\Business\\Business.csproj"
+            "c:\\Users\\planet\\TodoApp\\Business\\Business.csproj": {
+              "projectPath": "c:\\Users\\planet\\TodoApp\\Business\\Business.csproj"
             }
           }
         }

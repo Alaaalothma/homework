@@ -32,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\planet\\TodoSolution\\Business\\Business.csproj",
+      "projectUniqueName": "c:\\Users\\planet\\TodoApp\\Business\\Business.csproj",
       "projectName": "Business",
-      "projectPath": "C:\\Users\\planet\\TodoSolution\\Business\\Business.csproj",
+      "projectPath": "c:\\Users\\planet\\TodoApp\\Business\\Business.csproj",
       "packagesPath": "C:\\Users\\planet\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\planet\\TodoSolution\\Business\\obj\\",
+      "outputPath": "c:\\Users\\planet\\TodoApp\\Business\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\planet\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -51,8 +51,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\planet\\TodoSolution\\DataAccess\\DataAccess.csproj": {
-              "projectPath": "C:\\Users\\planet\\TodoSolution\\DataAccess\\DataAccess.csproj"
+            "c:\\Users\\planet\\TodoApp\\DataAccess\\DataAccess.csproj": {
+              "projectPath": "c:\\Users\\planet\\TodoApp\\DataAccess\\DataAccess.csproj"
             }
           }
         }
